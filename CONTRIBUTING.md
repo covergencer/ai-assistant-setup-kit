@@ -27,5 +27,5 @@ The most important rule: a first-time user must succeed in 10 minutes. Suggestio
 sh scripts/check.sh
 ```
 
-프롬프트가 README와 같은지, 개인 정보·비밀값 모양이 없는지, 등급 이름이 밖에 없는지 검사합니다.
-It checks that prompts match their README boxes, that no personal data or secret-looking strings exist, and that no tier names leak outside the prompts.
+프롬프트가 README와 같은지, 개인 정보·비밀값 모양이 없는지, 등급 이름이 어디에도 없는지 검사합니다.
+It checks that prompts match their README boxes, that no personal data or secret-looking strings exist, and that no tier names appear anywhere.
