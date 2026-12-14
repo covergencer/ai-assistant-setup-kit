@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="t d">
+  <title id="t">How the AI Assistant Setup Kit works</title>
+  <desc id="d">1. Pick one AI 2. Answer 6 questions 3. Get a setup plan and ready-to-paste settings. Say go deeper for more.</desc>
+  <style>
+    .f{font-family:Pretendard,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+    .n{font-size:22px;font-weight:800;fill:#FBF1E6}
+    .h{font-size:24px;font-weight:800;fill:#111111}
+    .s{font-size:16px;font-weight:500;fill:rgba(17,17,17,.70)}
+    .k{font-size:15px;font-weight:600;fill:rgba(17,17,17,.70)}
+  </style>
+  <rect width="960" height="300" fill="#FBF1E6"/>
+  <rect x="32" y="40" width="272" height="188" rx="14" fill="#FFFFFF" stroke="rgba(17,17,17,.12)"/>
+  <circle cx="72" cy="84" r="20" fill="#111111"/><text class="f n" x="72" y="92" text-anchor="middle">1</text>
+  <text class="f h" x="56" y="140">Pick one AI</text>
+  <text class="f s" x="56" y="170">Claude · ChatGPT</text>
+  <text class="f s" x="56" y="194">Gemini · Hermes</text>
+  <path d="M316 134 L336 134" stroke="#111111" stroke-width="3" stroke-linecap="round"/>
+  <path d="M332 126 L342 134 L332 142" fill="none" stroke="#111111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="352" y="40" width="272" height="188" rx="14" fill="#FFFFFF" stroke="rgba(17,17,17,.12)"/>
+  <circle cx="392" cy="84" r="20" fill="#111111"/><text class="f n" x="392" y="92" text-anchor="middle">2</text>
+  <text class="f h" x="376" y="140">Answer 6 questions</text>
+  <text class="f s" x="376" y="170">your work · your tasks</text>
+  <text class="f s" x="376" y="194">answer style · your rules</text>
+  <path d="M636 134 L656 134" stroke="#111111" stroke-width="3" stroke-linecap="round"/>
+  <path d="M652 126 L662 134 L652 142" fill="none" stroke="#111111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="672" y="40" width="256" height="188" rx="14" fill="#FFFFFF" stroke="#B8101C" stroke-width="2"/>
+  <circle cx="712" cy="84" r="20" fill="#B8101C"/><text class="f n" x="712" y="92" text-anchor="middle">3</text>
+  <text class="f h" x="696" y="140">Your assistant</text>
+  <text class="f s" x="696" y="170">setup plan</text>
+  <text class="f s" x="696" y="194">settings · 5 prompts</text>
+  <text class="f k" x="480" y="270" text-anchor="middle">About 10 minutes · say "go deeper" and the interview continues</text>
+</svg>
