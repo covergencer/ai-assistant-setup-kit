@@ -1,7 +1,7 @@
 # 함께 만들기 / Contributing
 
-이 키트는 "처음 쓰는 사람도 10분 안에" 를 지키는 것이 가장 중요합니다. 고침 제안을 환영합니다.
-The most important rule: a first-time user must succeed in 10 minutes. Suggestions are welcome.
+이 키트는 "처음 쓰는 사람도 10분 안에 맞춤 결과를 받고, 설정 칸을 못 찾아도 바로 써 보는 것"을 지키는 것이 가장 중요합니다. 고침 제안을 환영합니다.
+The most important rule: a first-time user gets a personal result within 10 minutes and can start using it even without finding the settings menu. Suggestions are welcome.
 
 ## 이렇게 도와주세요 / How to help
 
@@ -19,7 +19,9 @@ The most important rule: a first-time user must succeed in 10 minutes. Suggestio
 2. **등급 이름표를 밖에 내지 않기**: README·예시·그림에 사용자 수준을 가르는 이름표나 번호를 붙이지 않습니다. 세팅의 깊이는 인터뷰 프롬프트 안에서만 정합니다(`scripts/check.sh`가 검사) / Never label users with levels or tiers in README, examples or images; depth is decided only inside the interview prompt (checked by `scripts/check.sh`).
 3. **개인 정보 넣지 않기**: 실제 이름·회사·고객·연락처·비밀번호·키·내부 주소는 예시에도 넣지 않습니다 / No real names, companies, clients, contacts, passwords, keys or internal addresses — not even in examples.
 4. **확인 안 된 가격·기능은 쓰지 않기**: 쓰려면 날짜와 출처를 붙입니다 / No unverified prices or features; add a date and source if you must.
-5. **프롬프트는 두 곳을 함께**: `prompts/interview.ko.md` 를 고치면 `README.md` 상자도, `interview.en.md` 를 고치면 `README.en.md` 상자도 고칩니다 / Edit the prompt and its README box together.
+5. **프롬프트는 두 곳을 함께**: `prompts/interview.*.md` 를 고친 뒤 `python3 scripts/sync_prompt.py` 로 README 상자를 맞춥니다 / Edit `prompts/interview.*.md`, then run `python3 scripts/sync_prompt.py` to update the README boxes.
+6. **한 번에 질문 하나 · 물음 하나**: 인터뷰 질문을 고칠 때 한 질문에 두 가지를 묻지 않습니다 / One question at a time, one ask per question.
+7. **계획과 실제 상태를 나누기**: 여러 AI·기기·자동 실행 예시에는 「지금 바로 됨 / 따로 설정해야 함 / 연결한 뒤 실제로 돌아가는지 확인해야 함」을 붙입니다 / Label multi-AI, device and automation items with their real state.
 
 ## 올리기 전 점검 / Before you open a PR
 

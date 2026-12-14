@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="688" viewBox="0 0 960 688" role="img" aria-labelledby="t d">
   <title id="t">Example result screen</title>
-  <desc id="d">Example of the setup plan and ready-to-paste settings the AI shows after the interview</desc>
+  <desc id="d">Example of the result the AI shows after the interview: try this first at the top, setup plan, ready-to-paste settings, check that it worked</desc>
   <style>
     .f{font-family:Pretendard,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
     .t{font-size:15px;font-weight:600;fill:rgba(17,17,17,.56)}
@@ -10,22 +10,26 @@
     .m{font-size:15px;font-weight:500;fill:rgba(17,17,17,.70)}
     .c{font-size:14px;font-weight:500;fill:#FBF1E6;font-family:ui-monospace,Menlo,Consolas,monospace}
   </style>
-  <rect width="960" height="560" fill="#FBF1E6"/>
-  <rect x="40" y="24" width="880" height="512" rx="16" fill="#FFFFFF" stroke="rgba(17,17,17,.12)"/>
+  <rect width="960" height="688" fill="#FBF1E6"/>
+  <rect x="40" y="24" width="880" height="640" rx="16" fill="#FFFFFF" stroke="rgba(17,17,17,.12)"/>
   <text class="f t" x="72" y="60">Example chat · office worker · ChatGPT</text>
   <rect x="520" y="80" width="368" height="44" rx="12" fill="#F4E6D6"/>
-  <text class="f u" x="540" y="108">Q6: Every day, on my work laptop</text>
-  <text class="f h" x="72" y="164">My AI Assistant Setup Plan</text>
-  <rect x="72" y="176" width="64" height="3" fill="#B8101C"/>
-  <text class="f b" x="72" y="210">• Role: planning team · daily, on a computer</text>
-  <text class="f b" x="72" y="238">• Tasks: meeting notes · report drafts · email replies</text>
-  <text class="f b" x="72" y="266">• Format: conclusion first, tables, formal tone</text>
-  <text class="f b" x="72" y="294">• Rules: no confidential data · sources on numbers</text>
-  <text class="f h" x="72" y="342">Ready-to-paste settings</text>
-  <text class="f m" x="72" y="368">Paste into: Settings → Personalization → Custom instructions</text>
-  <rect x="72" y="382" width="816" height="96" rx="10" fill="#111111"/>
-  <text class="f c" x="92" y="412">[About me] I work on a planning team: meeting notes, reports, email.</text>
-  <text class="f c" x="92" y="438">[How to respond] Conclusion first, tables. Notes = decisions / to-dos / questions.</text>
-  <text class="f c" x="92" y="464">Source or "needs checking" on numbers. Company names become [Company].</text>
-  <text class="f m" x="72" y="510">If you want to tune this further, just say "go deeper".</text>
+  <text class="f u" x="540" y="108">Q6: Every day on a computer</text>
+  <text class="f h" x="72" y="160">Try this first</text>
+  <rect x="72" y="170" width="64" height="3" fill="#B8101C"/>
+  <rect x="72" y="184" width="816" height="44" rx="10" fill="#F4E6D6"/>
+  <text class="f u" x="92" y="212">“Turn the meeting notes below into a decisions / to-dos / open questions table.”</text>
+  <text class="f h" x="72" y="272">My AI Assistant Setup Plan</text>
+  <text class="f b" x="72" y="302">• Tasks: meeting notes · report drafts · email replies</text>
+  <text class="f b" x="72" y="328">• Format: conclusion first, tables, formal tone</text>
+  <text class="f b" x="72" y="354">• Rules: no confidential data · sources on numbers</text>
+  <text class="f h" x="72" y="398">Ready-to-paste settings</text>
+  <text class="f m" x="72" y="422">Paste into: Settings → Personalization → Custom instructions (promises the AI always keeps)</text>
+  <rect x="72" y="436" width="816" height="72" rx="10" fill="#111111"/>
+  <text class="f c" x="92" y="464">[About me] I work on a planning team: meeting notes, reports, email.</text>
+  <text class="f c" x="92" y="490">[How to respond] Conclusion first, tables. Source or "needs checking" on numbers.</text>
+  <text class="f m" x="72" y="532">Can't find the box? Paste it at the very start of a new chat (it applies inside that chat only).</text>
+  <text class="f h" x="72" y="576">Check that it worked</text>
+  <text class="f b" x="72" y="604">In a new chat: "How much will our sales grow next month?" → no made-up number = it worked</text>
+  <text class="f m" x="72" y="640">If you want to tune this further, just say "go deeper".</text>
 </svg>

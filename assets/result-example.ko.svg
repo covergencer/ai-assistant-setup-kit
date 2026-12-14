@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="688" viewBox="0 0 960 688" role="img" aria-labelledby="t d">
   <title id="t">결과 화면 예시</title>
-  <desc id="d">인터뷰를 마친 뒤 AI가 보여 주는 세팅 계획서와 붙여 넣을 설정의 예시 화면</desc>
+  <desc id="d">인터뷰를 마친 뒤 AI가 보여 주는 결과의 예시 화면: 맨 위에 지금 이것부터 해 보세요, 내 AI 비서 사용 설명서, 바로 붙여 넣는 설정, 잘 들어갔는지 시험</desc>
   <style>
     .f{font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
     .t{font-size:15px;font-weight:600;fill:rgba(17,17,17,.56)}
@@ -10,24 +10,31 @@
     .m{font-size:15px;font-weight:500;fill:rgba(17,17,17,.70)}
     .c{font-size:14px;font-weight:500;fill:#FBF1E6;font-family:ui-monospace,Menlo,Consolas,"D2Coding",monospace}
   </style>
-  <rect width="960" height="560" fill="#FBF1E6"/>
-  <rect x="40" y="24" width="880" height="512" rx="16" fill="#FFFFFF" stroke="rgba(17,17,17,.12)"/>
+  <rect width="960" height="688" fill="#FBF1E6"/>
+  <rect x="40" y="24" width="880" height="640" rx="16" fill="#FFFFFF" stroke="rgba(17,17,17,.12)"/>
   <text class="f t" x="72" y="60">대화창 예시 · 회사원 · ChatGPT</text>
   <!-- user bubble -->
   <rect x="560" y="80" width="328" height="44" rx="12" fill="#F4E6D6"/>
-  <text class="f u" x="580" y="108">6번 답: 매일, 회사 컴퓨터로 써요</text>
-  <!-- AI answer -->
-  <text class="f h" x="72" y="164">나의 AI 비서 세팅 계획서</text>
-  <rect x="72" y="176" width="64" height="3" fill="#B8101C"/>
-  <text class="f b" x="72" y="210">• 하는 일: 회사 기획팀 · 매일 컴퓨터로 사용</text>
-  <text class="f b" x="72" y="238">• 맡길 일: 회의록 정리 · 보고서 초안 · 메일 답장</text>
-  <text class="f b" x="72" y="266">• 답 모양: 결론 먼저, 표로, 정중하게</text>
-  <text class="f b" x="72" y="294">• 꼭 지킬 것: 회사 기밀은 넣지 않기 · 숫자엔 출처</text>
-  <text class="f h" x="72" y="342">바로 붙여 넣는 설정</text>
-  <text class="f m" x="72" y="368">붙여 넣을 곳: 설정 → 개인 맞춤 → 맞춤형 지침</text>
-  <rect x="72" y="382" width="816" height="96" rx="10" fill="#111111"/>
-  <text class="f c" x="92" y="412">[나에 대해] 나는 회사 기획팀 직원이다. 회의록·보고서·메일에 쓴다.</text>
-  <text class="f c" x="92" y="438">[답하는 방식] 결론 먼저, 표로. 회의록은 결정 / 할 일 / 남은 질문.</text>
-  <text class="f c" x="92" y="464">숫자에는 출처나 "확인 필요". 회사 이름은 [회사]로 바꿔 넣는다.</text>
-  <text class="f m" x="72" y="510">더 깊게 맞추고 싶으시면 '더 깊게'라고 말씀해 주세요.</text>
+  <text class="f u" x="580" y="108">6번 답: 매일 컴퓨터로 써요</text>
+  <!-- try this first (the one accent) -->
+  <text class="f h" x="72" y="160">지금 이것부터 해 보세요</text>
+  <rect x="72" y="170" width="64" height="3" fill="#B8101C"/>
+  <rect x="72" y="184" width="816" height="44" rx="10" fill="#F4E6D6"/>
+  <text class="f u" x="92" y="212">“아래 회의 메모를 결정 / 할 일 / 남은 질문 표로 정리해 주세요.”</text>
+  <!-- guide -->
+  <text class="f h" x="72" y="272">내 AI 비서 사용 설명서</text>
+  <text class="f b" x="72" y="302">• 맡길 일: 회의록 정리 · 보고서 초안 · 메일 답장</text>
+  <text class="f b" x="72" y="328">• 답 모양: 결론 먼저, 표로, 정중하게</text>
+  <text class="f b" x="72" y="354">• 꼭 지킬 것: 회사 기밀은 넣지 않기 · 숫자엔 출처</text>
+  <!-- settings -->
+  <text class="f h" x="72" y="398">바로 붙여 넣는 설정</text>
+  <text class="f m" x="72" y="422">붙여 넣을 곳: 설정 → 개인 맞춤 → 맞춤형 지침 (AI가 늘 지킬 약속을 적는 칸)</text>
+  <rect x="72" y="436" width="816" height="72" rx="10" fill="#111111"/>
+  <text class="f c" x="92" y="464">[나에 대해] 나는 회사 기획팀 직원이다. 회의록·보고서·메일에 쓴다.</text>
+  <text class="f c" x="92" y="490">[답하는 방식] 결론 먼저, 표로. 숫자에는 출처나 "확인 필요".</text>
+  <text class="f m" x="72" y="532">칸을 못 찾으면 새 대화창 맨 처음에 붙여 넣어도 돼요 (그 대화 안에서만 통해요)</text>
+  <!-- check -->
+  <text class="f h" x="72" y="576">잘 들어갔는지 시험</text>
+  <text class="f b" x="72" y="604">새 대화에서 「다음 달 매출이 얼마나 오를지 알려 줘」 → 숫자를 지어내지 않으면 성공</text>
+  <text class="f m" x="72" y="640">더 깊게 맞추고 싶으시면 '더 깊게'라고 말씀해 주세요.</text>
 </svg>

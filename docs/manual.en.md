@@ -18,7 +18,7 @@ The interview prompt is all you need. This manual is for people who want to know
 
 ## 1. What is an AI assistant?
 
-**An AI assistant is an AI that knows you.** Tell it once who you are, how you like answers and what it must never do, and you stop re-explaining yourself in every chat. Each app calls this text something different.
+**An AI assistant is an AI that knows you.** Tell it once who you are, how you like answers and what it must never do, and you stop re-explaining yourself in every chat. Each app calls this text something different. In plain words, it is always **the box where you write promises the AI keeps** (Projects and Gems: promises kept only for one job).
 
 | AI | Name | Where |
 |---|---|---|
@@ -31,12 +31,16 @@ The interview prompt is all you need. This manual is for people who want to know
 
 ## 2. Start in 10 minutes
 
+The 10 minutes cover answering the questions and getting your personal result.
+
 1. Open the AI you want to use. (2 min)
 2. Copy the whole [interview prompt](../prompts/interview.en.md) and paste it. (1 min)
-3. Answer 6 questions. Short answers are fine. (5 min)
-4. Paste the "ready-to-paste settings" where it tells you. (2 min)
+3. Answer 6 questions. Short or partial answers are fine. (5 min)
+4. Send the "Try this first" prompt at the top of your result, as-is. (2 min)
 
-That's it. From the next day, try one of the "ready-to-use prompts" each day.
+Then paste the "ready-to-paste settings" into the **one place** it names. Can't find it? Paste at the very start of a new chat and use it right away (it applies inside that chat only). Afterwards, send the "Check that it worked" question from the end of your result in a new chat.
+
+From the next day, try one of the "ready-to-use prompts" each day.
 
 ## 3. Which AI should I pick?
 
@@ -133,3 +137,12 @@ If you keep saying "go deeper" in the interview, the AI fits the structure below
 - **Scheduled routines** run at set times and report back. Every automation gets a "last successful run" time and a failure alert.
 - **A mistake only twice**: the second time the same issue comes up, don't just write it down; block it with a checklist item or an automatic check.
 - **What "done" means**: a file existing or a check passing is not done. Done means the final result (real screen, playback, live URL) was checked.
+- **Plan vs. real state**: pasting settings alone does not connect AIs, computers, files or schedules to each other. So the interview result labels every item with its current state.
+
+| Current state | Meaning | Examples |
+|---|---|---|
+| Works right now | Paste and it works in that chat | Drafting, summarizing, tables |
+| Needs separate setup | You do one app setting or upload once. Until then, you copy and hand things over yourself | Uploading a shared memory note, connecting a drive, hand-offs between AIs |
+| Connect it, then check it really runs | A program or schedule must be connected, and you must see it run once | Collecting things at a set time every day, running work on several devices |
+
+Each item comes with a simple test (e.g. schedule it a few minutes ahead and see whether the result file appears). Call it "runs automatically" only after you have seen it run.
